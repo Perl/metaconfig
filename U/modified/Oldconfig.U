@@ -360,6 +360,8 @@ EOM
 			esac
 			$test -f /system/lib/libandroid.so && osname=linux-android
 			;;
+		midnightbsd) osname=midnightbsd
+			osvers="$3" ;;
 		MiNT)	osname=mint
 			;;
 		minix)	osname=minix
